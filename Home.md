@@ -1,6 +1,4 @@
-# 1Bot Wiki
-
-This serves as documentation for 1Bot and all its commands and features.
+Welcome to the 1Bot Wiki. This serves as documentation for all of 1Bot's commands and features.
 
 # Quick tips
 
