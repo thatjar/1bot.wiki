@@ -106,11 +106,3 @@ Note: Duration from days and hours are added up and the total is the actual mess
 `silent` (optional): Whether to hide the ban message (perform the ban without sending any message publicly). Default: False.
 
 **Permissions Required:** Ban members.
-
-## /emoji
-
-Create an emoji from an image URL.
-
-**Options:**  
-`url` (required): The emoji image link. Must be a direct link to an image file (PNG, JPEG, GIF, or WEBP).  
-`name` (required): The name of the emoji. Must be between 2-32 characters in length.
