@@ -1,4 +1,4 @@
-Welcome to the 1Bot Wiki. This serves as documentation for all of 1Bot's commands and features.
+**Welcome to the 1Bot Wiki. This serves as documentation for all of 1Bot's commands and features.**
 
 # Quick tips
 
@@ -8,6 +8,11 @@ Welcome to the 1Bot Wiki. This serves as documentation for all of 1Bot's command
 There are two types of context menu commands: Message commands and User commands.  
 **Message commands:** On desktop, right click a message and go to Apps. On mobile, hold down a message and go to Apps.  
 **User commands:** On desktop, right click a user (their name or avatar on a message, or their entry in the member list) and go to Apps. On mobile, open their profile, tap the three-dot menu and go to Apps.
+
+## Support server
+
+Join [the support server](https://discord.gg/JGcnKxEPsW) to get help with 1Bot.  
+If you don't have a GitHub account, you can also submit bug reports and suggestions in the server.
 
 # FAQ
 
