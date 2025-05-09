@@ -54,8 +54,6 @@ Ask the magic 8-ball a question.
 
 Flip a coin - responds with either heads or tails.
 
-**Options:** None.
-
 **Cooldown:** 3 uses every 15 seconds per channel.
 
 **Usable everywhere.**
@@ -87,8 +85,6 @@ Mock a string of text - responds with the same text but in aLtErNaTe cAsInG.
 
 Get a random dad joke from [icanhazdadjoke](https://icanhazdadjoke.com).
 
-**Options:** None.
-
 **Cooldown:** 2 uses every 10 seconds per channel.
 
 **Usable everywhere.**
@@ -96,8 +92,6 @@ Get a random dad joke from [icanhazdadjoke](https://icanhazdadjoke.com).
 ## /dog
 
 Get a random dog image and fact via [Some Random Api](https://some-random-api.com).
-
-**Options:** None.
 
 **Cooldown:** 1 use every 10 seconds per channel.
 
@@ -107,8 +101,6 @@ Get a random dog image and fact via [Some Random Api](https://some-random-api.co
 
 Get a random cat image and fact via [Some Random Api](https://some-random-api.com).
 
-**Options:** None.
-
 **Cooldown:** 1 use every 10 seconds per channel.
 
 **Usable everywhere.**
@@ -116,8 +108,6 @@ Get a random cat image and fact via [Some Random Api](https://some-random-api.co
 ## /panda
 
 Get a random panda image and fact via [Some Random Api](https://some-random-api.com).
-
-**Options:** None.
 
 **Cooldown:** 1 use every 10 seconds per channel.
 
@@ -160,8 +150,6 @@ Get an xkcd comic - either a random comic or the latest.
 ## /meme
 
 Get a random meme from r/memes, r/me_irl or r/dankmemes.
-
-**Options:** None.
 
 **Cooldown:** 1 use every 10 seconds per channel.
 
