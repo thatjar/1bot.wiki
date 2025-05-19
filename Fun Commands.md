@@ -26,10 +26,10 @@ Play a simple game of rock-paper-scissors with another user. The user will be pi
 DMs: Yes.  
 Servers: Requires "Use external apps" permission.
 
-## /quote
+## Quote
 
-**Can also be used as a [Message context menu command](home#context-menu-commands).**  
-Create a quote image from a piece of text and a user's avatar (via [Pop Cat API](https://popcat.xyz/api)).
+A [Message context menu command](home#context-menu-commands) to create a quote image from a message and its author's avatar (via [Pop Cat API](https://popcat.xyz/api)).  
+The author of the quote can delete the quote image anytime.
 
 **Options:**  
 `text` (required): The text to use as the quote. Must be within 100 characters.  
