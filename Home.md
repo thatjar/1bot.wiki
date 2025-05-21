@@ -19,7 +19,7 @@ If you don't have a GitHub account, you can also submit bug reports and suggesti
 ## 1. How can I disable a command?
 
 With the Manage Server permission, you can go to Server Settings > Integrations > 1Bot and look for the command you want to disable. If you want to disable it for all users, add a role override for the `@everyone` role and deny the command for it. Similarly, you can also override commands for other roles or for channels.  
-Some commands you may want to disable to keep language clean include /lyrics, /define, and /xkcd.
+Some commands you may want to disable to keep language clean include /urban, /lyrics, /define, and /xkcd.
 
 ## 2. How can I select a non-member for a command (e.g., /ban or /userinfo)?
 

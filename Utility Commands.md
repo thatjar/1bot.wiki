@@ -115,3 +115,14 @@ Create an emoji from an image URL.
 **Cooldown:** 2 uses every 20 seconds per channel.
 
 **Usable in:** Servers only.
+
+## /urban
+
+Get the definition of a term from [Urban Dictionary](https://www.urbandictionary.com/).
+
+**Options:**  
+`term` (required): The term to define.
+
+**Cooldown:** 3 uses every 20 seconds per channel.
+
+**Usable everywhere.**
