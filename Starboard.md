@@ -8,7 +8,7 @@ Set the channel and threshold for the starboard. This will enable the starboard 
 
 **Options:**  
 `channel` (required): The channel to set the starboard in.  
-`min_stars` (optional): Threshold of star reactions required for a message to be added to the starboard. Default: 5.
+`min_stars` (optional): Threshold of star reactions required for a message to be added to the starboard. Must be between 2-20. Default: 5.
 
 **Permissions Required:** Manage server (can be overridden).
 
