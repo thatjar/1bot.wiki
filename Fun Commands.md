@@ -1,6 +1,6 @@
 # Category: Fun Commands
 
-## /tictactoe
+## /games tictactoe
 
 Play a simple game of tic-tac-toe with another user. The user will be pinged and asked for confirmation. If the user does not respond within 60 seconds, the game will be cancelled.
 
@@ -13,9 +13,22 @@ Play a simple game of tic-tac-toe with another user. The user will be pinged and
 DMs: Yes.  
 Servers: Requires "Use external apps" permission.
 
-## /rockpaperscissors
+## /games rockpaperscissors
 
 Play a simple game of rock-paper-scissors with another user. The user will be pinged and asked for confirmation. If the user does not respond within 60 seconds, the game will be cancelled.
+
+**Options:**  
+`user` (required): The user to play with.
+
+**Cooldown:** 2 uses every 30 seconds per channel.
+
+**Usable in:**  
+DMs: Yes.  
+Servers: Requires "Use external apps" permission.
+
+## /games battleship
+
+Play a Battleship game with another user. The bot will instruct you on how to play.
 
 **Options:**  
 `user` (required): The user to play with.

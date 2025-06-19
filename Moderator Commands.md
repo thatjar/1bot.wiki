@@ -1,6 +1,6 @@
 # Category: Moderator Commands
 
-All the commands in this category are only usable with 1Bot installed on a server, not on an account.
+All the commands in this category are only usable in servers with 1Bot installed on the server, not on an account.
 
 ## /embed
 
