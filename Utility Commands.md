@@ -13,7 +13,7 @@ Get the current weather information for a location (sky status, temperature, fee
 
 ## Command group: /convert
 
-A group of commands to quickly convert between metric and imperial units.  
+A group of commands to quickly convert between metric and imperial units, as well as currencies.  
 **Usable everywhere.**
 
 ## /convert temperature
@@ -47,6 +47,15 @@ Convert weights between kilograms and pounds.
 **Options:**  
 `weight` (required): The weight to convert. Assumed to be in the opposite unit of the target unit.  
 `target` (required): The target unit to convert to.
+
+## /convert currency
+
+Convert currencies between two currencies using exchange rates from [ExchangeRate-API](https://www.exchangerate-api.com/).
+
+**Options:**  
+`amount` (required): The amount to convert.  
+`from` (required): The currency code to convert from.  
+`to` (required): The currency code to convert to.
 
 ## /lyrics
 
