@@ -22,7 +22,7 @@ Convert temperatures between Celsius and Fahrenheit.
 
 **Options:**  
 `temperature` (required): The temperature to convert. Assumed to be in the opposite unit of the target unit.  
-`target` (required): The target unit to convert to.
+`to` (required): The target unit to convert to.
 
 ## /convert distance
 
@@ -30,7 +30,7 @@ Convert distances between kilometers and miles.
 
 **Options:**  
 `distance` (required): The distance to convert. Assumed to be in the opposite unit of the target unit.  
-`target` (required): The target unit to convert to.
+`to` (required): The target unit to convert to.
 
 ## /convert length
 
@@ -38,7 +38,7 @@ Convert lengths between centimetres and inches.
 
 **Options:**  
 `length` (required): The length to convert. Assumed to be in the opposite unit of the target unit.  
-`target` (required): The target unit to convert to.
+`to` (required): The target unit to convert to.
 
 ## /convert weight
 
@@ -46,7 +46,7 @@ Convert weights between kilograms and pounds.
 
 **Options:**  
 `weight` (required): The weight to convert. Assumed to be in the opposite unit of the target unit.  
-`target` (required): The target unit to convert to.
+`to` (required): The target unit to convert to.
 
 ## /convert currency
 
@@ -135,3 +135,10 @@ Get the definition of a term from [Urban Dictionary](https://www.urbandictionary
 **Cooldown:** 3 uses every 20 seconds per channel.
 
 **Usable everywhere.**
+
+## /worldclock
+
+Get the current time in any timezone.
+
+**Options:**  
+`timezone` (required): The timezone to get the current time for (e.g. "America/New_York")
