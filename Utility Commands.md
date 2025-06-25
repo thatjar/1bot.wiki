@@ -102,10 +102,10 @@ Get the definition of a term from [Wiktionary](https://en.wiktionary.org/) via [
 
 ## /charinfo
 
-Get information about a character (Unicode name, codepoint and more).
+Get information about characters (Unicode name, codepoint etc).
 
 **Options:**  
-`character` (required): The character to get information about.
+`characters` (required): The characters to get information about. Up to 20 characters allowed.
 
 **Cooldown:** 3 uses every 20 seconds per channel.
 
