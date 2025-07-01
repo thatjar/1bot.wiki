@@ -45,10 +45,9 @@ Play hangman (single player) - play by yourself or give a custom word for anothe
 
 **Options:**  
 `difficulty` (optional): The difficulty of the word; higher difficulties increase word length. Default: medium.  
-`custom_word` (optional): A custom word to give another user instead of a random one. Must be between 3 and 30 characters long. Default: random word to play by yourself.  
-`player` (optional): The user to give the custom word to. If not provided, you will play by yourself.
+`player` (optional): The user to give a custom word to. If not provided, you will play by yourself with a random word.
 
-**Cooldown:** 2 uses every 30 seconds per channel.
+**Cooldown:** 2 uses every 20 seconds per channel.
 
 **Usable in:**  
 DMs: Yes.  
