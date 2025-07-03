@@ -4,8 +4,6 @@
 
 Get statistics and information about the bot, including server count, uptime, and more.
 
-**Cooldown:** 2 uses every 10 seconds per channel.
-
 **Usable everywhere.**
 
 ## /avatar
@@ -16,8 +14,6 @@ Get the server avatar or global avatar of any user.
 `user` (optional): The user (or [user ID](home#2-how-can-i-select-a-non-member-for-a-command-eg-ban-or-userinfo)) to get the avatar of. Default: yourself.  
 `profile` (optional): Whether to get the avatar of the user's server profile or user (global) profile. Default: server.
 
-**Cooldown:** 2 uses every 15 seconds per channel.
-
 **Usable everywhere.**
 
 ## /banner
@@ -27,8 +23,6 @@ Get the server banner or global banner of any user.
 **Options:**  
 `user` (optional): The user to get the banner of. Default: yourself.  
 `profile` (optional): Whether to get the banner of the user's server profile or user (global) profile. Default: user.
-
-**Cooldown:** 2 uses every 15 seconds per channel.
 
 **Usable everywhere.**
 

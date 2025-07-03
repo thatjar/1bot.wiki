@@ -74,8 +74,8 @@ Translate text between languages via Google Translate.
 
 **Options:**  
 `text` (required): The text to translate.  
-`destination` (optional): The language to translate to. Default: English.  
-`source` (optional): The language to translate from. Default: Auto-detect.
+`to` (optional): The language to translate to. Default: English.  
+`from` (optional): The language to translate from. Default: Auto-detect.
 
 **Cooldown:** 2 uses every 30 seconds per channel.
 
