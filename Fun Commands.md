@@ -116,7 +116,7 @@ Get a random dad joke from [icanhazdadjoke](https://icanhazdadjoke.com).
 
 **Usable everywhere.**
 
-## /dog
+## /animal dog
 
 Get a random dog image and fact via [Some Random Api](https://some-random-api.com).
 
@@ -124,7 +124,7 @@ Get a random dog image and fact via [Some Random Api](https://some-random-api.co
 
 **Usable everywhere.**
 
-## /cat
+## /animal cat
 
 Get a random cat image and fact via [Some Random Api](https://some-random-api.com).
 
@@ -132,9 +132,17 @@ Get a random cat image and fact via [Some Random Api](https://some-random-api.co
 
 **Usable everywhere.**
 
-## /panda
+## /animal panda
 
 Get a random panda image and fact via [Some Random Api](https://some-random-api.com).
+
+**Cooldown:** 1 use every 10 seconds per channel.
+
+**Usable everywhere.**
+
+## /animal fox
+
+Get a random fox image and fact via [Some Random Api](https://some-random-api.com).
 
 **Cooldown:** 1 use every 10 seconds per channel.
 
