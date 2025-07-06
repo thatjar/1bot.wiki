@@ -138,7 +138,7 @@ Get the definition of a term from [Urban Dictionary](https://www.urbandictionary
 
 ## /worldclock
 
-Get the current time in any timezone.
+Get the current time in any timezone. Also shows UTC offset and Daylight Saving Time (DST) if applicable.
 
 **Options:**  
-`timezone` (required): The timezone to get the current time for (e.g. "America/New_York")
+`timezone` (required): The timezone name to get the current time for (e.g. "America/New_York")
