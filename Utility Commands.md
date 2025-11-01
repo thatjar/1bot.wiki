@@ -57,6 +57,8 @@ Convert currencies between two currencies using exchange rates from [ExchangeRat
 `from` (required): The currency code to convert from.  
 `to` (required): The currency code to convert to.
 
+**Cooldown:** 2 uses every 10 seconds per channel.
+
 ## /lyrics
 
 Get the lyrics of a song via [LRCLIB](https://lrclib.net/).
