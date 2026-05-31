@@ -41,11 +41,10 @@ Servers: Requires "Use external apps" permission.
 
 ## /games hangman
 
-Play hangman (single player) - play by yourself or give a custom word for another user to guess.
+Make a game of hangman for another user with a word of your choice.
 
 **Options:**  
-`difficulty` (optional): The difficulty of the word; higher difficulties increase word length. Default: medium.  
-`player` (optional): The user to give a custom word to. If not provided, you will play by yourself with a random word.
+`player` (required): The user to give the game to.
 
 **Cooldown:** 2 uses every 20 seconds per channel.
 
