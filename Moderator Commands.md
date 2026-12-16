@@ -64,6 +64,7 @@ Make the current channel read-only for a role (disable their permissions to send
 
 **Options:**  
 `role` (optional): The role to set permissions for. Default: `@everyone`.  
+`disablethreads` (optional): Whether to also disable thread creation permissions for this role. Default: True.  
 `reason` (optional): Reason that appears in the audit log.  
 `silent` (optional): Whether to hide the lock message (perform the lock without sending any message publicly). Default: False.
 
@@ -73,7 +74,11 @@ Make the current channel read-only for a role (disable their permissions to send
 
 Reset message and thread creation permissions in the current channel for a role.
 
-**Options:** Same as lock.
+**Options:**  
+`role` (optional): The role to reset permissions for. Default: `@everyone`.  
+`resetthreads` (optional): Whether to also reset thread creation permissions for this role. Default: True.  
+`reason` (optional): Reason that appears in the audit log.  
+`silent` (optional): Whether to hide the unlock message (perform the unlock without sending any message publicly). Default: False.
 
 **Permissions Required:** Manage roles.
 
